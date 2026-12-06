@@ -152,6 +152,7 @@ a:hover {
   z-index: 500;
   background-color: var(--bg-surface);
   border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
 }
 
 .header-inner {
@@ -306,6 +307,7 @@ h2 {
 
 .profile-img {
   border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
   margin-inline: auto;
 }
 
@@ -333,7 +335,6 @@ h2 {
 .skills-table th,
 .skills-table td {
   padding: 0.875rem 1rem;
-  border-bottom: 1px solid var(--border-color);
 }
 
 .skills-table thead th {
@@ -390,6 +391,7 @@ h2 {
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
   overflow: hidden;
+  box-shadow: var(--shadow-sm);
 }
 
 .project-card-body {
@@ -438,6 +440,7 @@ h2 {
   padding: 1.25rem;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
 }
 
 .form-group {
