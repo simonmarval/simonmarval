@@ -135,6 +135,30 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // Light / Dark theme toggle
+if (themeToggle) {
+  const savedTheme = localStorage.getItem("portfolioTheme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeToggle.setAttribute("aria-pressed", "true");
+    themeToggle.textContent = "Light Mode";
+    themeToggle.setAttribute("aria-label", "Switch to light theme");
+  }
+
+  themeToggle.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    const nextTheme = isDark ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", nextTheme);
+    localStorage.setItem("portfolioTheme", nextTheme);
+    themeToggle.setAttribute("aria-pressed", String(!isDark));
+    themeToggle.textContent = isDark ? "Dark Mode" : "Light Mode";
+    themeToggle.setAttribute(
+      "aria-label",
+      isDark ? "Switch to dark theme" : "Switch to light theme"
+    );
+  });
+}
+
   // Render initial projects and wire filter buttons
   renderProjects(PROJECTS_DATA, "All");
 
