@@ -1,2 +1,2 @@
-GitHub Repository URL: https://github.com/simonmarval/simonmarval.github.io
-Published Website URL: https://simonmarval.github.io/
+GitHub Repository URL: https://github.com/simonmarval/simonmarval
+Published Website URL: https://simonmarval.github.io/simonmarval/

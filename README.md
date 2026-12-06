@@ -6,8 +6,8 @@ client side form validation and deployed via GitHub Pages.
 
 Live Website & Repository
 
-GitHub Repository URL: https://github.com/simonmarval/simonmarval.git
-Published Website URL: https://simonmarval.github.io/
+GitHub Repository URL: https://github.com/simonmarval/simonmarval
+Published Website URL: https://simonmarval.github.io/simonmarval/
 
 Features & Sections
 	•	Home:Features buttons that lead parts of the site while introducing who the site is about.
