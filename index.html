@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website showcasing web development skills,
+  projects, and contact information.">
+  <title>Simon Marval | Art Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div id="top" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-name" href="#home">Simon Marval</a>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-pressed="false"
+          aria-label="Switch to dark theme"
+        >
+          Dark Mode
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+          aria-label="Toggle navigation menu"
+        >
+          Menu
+        </button>
+      </div>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About Me</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Home  -->
+    <section id="home" class="section hero-section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Personal Portfolio</p>
+          <h1 id="hero-heading">Hi, I am Simon Marval — Music Producer &amp; Videographer</h1>
+          <p class="hero-text">
+            I create compelling visual & sonic experiences that blend artistic vision with technical precision.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="images/profile.jpg"
+            alt="Portrait of Simon Marval working at a desk with a laptop"
+            width="600"
+            height="600"
+            class="profile-img"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Me -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 id="about-heading">About Me</h2>
+        <div class="about-grid">
+          <p>
+            I am an artist and aspiring web developer. My coursework and personal practice emphasize technical ability
+            and creativity that comes from years of experience. Knowing what to do
+            and when to do it is a skill of its own.
+          </p>
+          <p>
+            Through the years I have been able to hone in taste in the work that I do. Everyone can make something,
+            but it takes a person with vision to make something that transcends the right now.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills -->
+    <section id="skills" class="section section-alt" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading">Skills &amp; Competencies</h2>
+        <p class="section-intro">
+          Core music production and video editing skills throughout many projects.
+        </p>
+
+        <div class="table-wrapper">
+          <table class="skills-table">
+            <caption class="sr-only">Technical skills, category, proficiency level, and key focus areas</caption>
+            <thead>
+              <tr>
+                <th scope="col">Skill / Area</th>
+                <th scope="col">Category</th>
+                <th scope="col">Proficiency</th>
+                <th scope="col">Focus</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Premiere Pro</th>
+                <td>Video Editing</td>
+                <td>Proficient</td>
+                <td>Story telling through visual narratives</td>
+              </tr>
+              <tr>
+                <th scope="row"> Logic Pro</th>
+                <td>Engineering, Production, Mixing, &amp; Mastering</td>
+                <td>Proficient</td>
+                <td>Designing sound that is clear & transcendent</td>
+              </tr>
+              <tr>
+                <th scope="row">HTML &amp; CSS</th>
+                <td>Building web pages &amp; Styling</td>
+                <td>Intermediate</td>
+                <td>Responsive design, layout & styling</td>
+              </tr>
+              <tr>
+                <th scope="row">Git &amp; GitHub Pages</th>
+                <td>Version Control &amp; Hosting</td>
+                <td>Intermediate</td>
+                <td>Commit workflows, repository structure & static site deployment</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2 id="projects-heading">Projects</h2>
+            <p class="section-intro">
+              These are shown dynamically from structured JavaScript data.
+            </p>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter projects by tag">
+            <button type="button" class="filter-btn is-active" data-filter="All">All</button>
+            <button type="button" class="filter-btn" data-filter="Responsive">Responsive</button>
+            <button type="button" class="filter-btn" data-filter="JavaScript">JavaScript</button>
+          </div>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 5. Contact -->
+    <section id="contact" class="section section-alt" aria-labelledby="contact-heading">
+      <div class="container contact-container">
+        <h2 id="contact-heading">Contact Me</h2>
+        <p class="section-intro">
+          Have a question or opportunity? Fill out the form below.
+        </p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+
+          <div class="form-group">
+            <label for="fullName">Full Name <span aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="fullName"
+              name="fullName"
+              required
+              minlength="2"
+              maxlength="80"
+              autocomplete="name"
+              aria-describedby="fullNameError"
+            >
+            <span class="error-message" id="fullNameError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="emailAddress">Email Address <span aria-hidden="true">*</span></label>
+            <input
+              type="email"
+              id="emailAddress"
+              name="emailAddress"
+              required
+              maxlength="120"
+              autocomplete="email"
+              aria-describedby="emailAddressError"
+            >
+            <span class="error-message" id="emailAddressError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="inquiryTopic">Topic</label>
+            <select id="inquiryTopic" name="inquiryTopic">
+              <option value="General Inquiry">General Inquiry</option>
+              <option value="Internship / Role">Internship / Role</option>
+              <option value="Collaboration">Project Collaboration</option>
+            </select>
+          </div>
+
+          <fieldset class="form-group fieldset-box">
+            <legend>Preferred Contact Method</legend>
+            <label class="choice-label">
+              <input type="radio" name="contactMethod" value="Email" checked>
+              Email
+            </label>
+            <label class="choice-label">
+              <input type="radio" name="contactMethod" value="Follow up Message">
+              Follow up Message
+            </label>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="messageText">Message <span aria-hidden="true">*</span></label>
+            <textarea
+              id="messageText"
+              name="messageText"
+              rows="5"
+              required
+              minlength="10"
+              maxlength="1000"
+              aria-describedby="messageTextError"
+            ></textarea>
+            <span class="error-message" id="messageTextError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="choice-label">
+              <input type="checkbox" id="confirmSample" name="confirmSample"
+                     required aria-describedby="confirmSampleError">
+              <span>I understand this demo form validates on
+                my own (the user) local computer without sending email to anyone including the website maker.</span>
+            </label>
+            <span class="error-message" id="confirmSampleError" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear">2026</span> Simon Marval. All rights reserved.</p>
+      <a href="#top" class="back-to-top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
